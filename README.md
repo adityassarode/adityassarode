@@ -13,3 +13,8 @@ When I come across an interesting problem, I research it, figure out what's actu
 * I'm fascinated by how AI is shrinking the gap between an idea and a working product
 * I enjoy turning ideas into things people actually use
 * I have more unfinished ideas than finished projects. Working on that.
+
+## Connect
+
+* Website: [adityasarode.com](https://adityasarode.com)
+* Email: [hello@adityasarode.com](mailto:hello@adityasarode.com)
