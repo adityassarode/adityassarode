@@ -1,20 +1,20 @@
-# Hey there! 👋
+# Hi, I'm Aditya Sarode 👋
 
-I'm Aditya Sarode, based in India.
+### Aspiring AI Engineer · Generative AI · Agentic Systems
 
-I spend most of my time thinking about products, AI, and why some products become part of people's daily lives while others are quickly forgotten.
+I build AI-powered applications, autonomous agents, and intelligent automation systems. I focus on turning LLM capabilities into practical software that can understand tasks, use tools, and get things done.
 
-When I come across an interesting problem, I research it, figure out what's actually worth building, and see it through to something real. Sometimes it turns into a project. Sometimes it doesn't. Either way, I enjoy the process.
+### What I Build
+- **AI Agents:** Agents that use tools and perform multi-step tasks.
+- **LLM Applications:** Practical applications powered by language models.
+- **AI Automation:** Workflows connecting AI with APIs and external tools.
+- **AI Products:** Software that solves real-world problems using AI.
 
-## Fun Facts
+### Currently Learning
+- Agentic AI and multi-agent systems
+- LLM fine-tuning and evaluation
+- Building reliable and safe AI systems
 
-* I learn best by building things
-* Most of my projects start from a question I can't stop thinking about
-* I'm fascinated by how AI is shrinking the gap between an idea and a working product
-* I enjoy turning ideas into things people actually use
-* I have more unfinished ideas than finished projects. Working on that.
-
-## Connect
-
-* Website: [adityasarode.com](https://adityasarode.com)
-* Email: [hello@adityasarode.com](mailto:hello@adityasarode.com)
+### Connect With Me
+- **Website:** [adityasarode.com](https://adityasarode.com)
+- **Email:** [hello@adityasarode.com](mailto:hello@adityasarode.com)
